@@ -23,7 +23,7 @@
 ![image](https://github.com/joshkhdev/psy-assist-platform/assets/56682573/ec5ffd8a-96a6-4326-8320-aca5b61901ba)
 
 
-6. Созданная origin-ветка доступна для создания локальной копии (на скрине показан пример с Git-клиентом SourceTree)
+6. Новая origin-ветка доступна для создания локальной копии (на скрине показан пример с Git-клиентом SourceTree)
 
 ![image](https://github.com/joshkhdev/psy-assist-platform/assets/56682573/1fbc0007-5410-4393-b33f-c515a8d56f91)
 
